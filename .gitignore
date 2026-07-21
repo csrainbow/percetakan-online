@@ -1,0 +1,8 @@
+database.sqlite
+logs/
+uploads/proofs/
+uploads/designs/
+.DS_Store
+Thumbs.db
+*.log
+.env
