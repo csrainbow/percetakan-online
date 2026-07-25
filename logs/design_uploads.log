@@ -1,0 +1,87 @@
+[2026-07-20 00:52:31] Unauthorized upload attempt - Array
+(
+    [ip] => 127.0.0.1
+)
+
+[2026-07-20 09:42:44] File uploaded - Array
+(
+    [customer] => 2
+    [file] => design_6a5d7d1472da3_1784511764.jpeg
+)
+
+[2026-07-20 09:42:45] Admin email sent - Array
+(
+    [email] => csrainbowprinting@gmail.com
+)
+
+[2026-07-20 10:11:52] File uploaded - Array
+(
+    [customer] => 2
+    [file] => design_6a5d83e85d8ab_1784513512.jpeg
+)
+
+[2026-07-20 10:11:53] Admin email sent - Array
+(
+    [email] => csrainbowprinting@gmail.com
+)
+
+[2026-07-20 15:25:16] Upload error - Array
+(
+    [error] => No file
+)
+
+[2026-07-20 15:30:47] File uploaded - Array
+(
+    [customer] => 2
+    [file] => design_6a5dcea708048_1784532647.jpg
+)
+
+[2026-07-20 15:30:48] Admin email sent - Array
+(
+    [email] => csrainbowprinting@gmail.com
+)
+
+[2026-07-20 15:31:28] File uploaded - Array
+(
+    [customer] => 2
+    [file] => design_6a5dced0cb37b_1784532688.jpg
+)
+
+[2026-07-20 15:31:29] Admin email sent - Array
+(
+    [email] => csrainbowprinting@gmail.com
+)
+
+[2026-07-20 15:42:02] File uploaded - Array
+(
+    [customer] => 2
+    [file] => design_6a5dd14a2ed3e_1784533322.jpg
+)
+
+[2026-07-20 15:42:03] Admin email sent - Array
+(
+    [email] => csrainbowprinting@gmail.com
+)
+
+[2026-07-20 15:42:52] File uploaded - Array
+(
+    [customer] => 2
+    [file] => design_6a5dd17c2290b_1784533372.jpg
+)
+
+[2026-07-20 15:42:52] Admin email sent - Array
+(
+    [email] => csrainbowprinting@gmail.com
+)
+
+[2026-07-20 20:28:57] File uploaded - Array
+(
+    [customer] => 2
+    [file] => design_6a5e148936bc1_1784550537.jpg
+)
+
+[2026-07-20 20:28:58] Admin email sent - Array
+(
+    [email] => csrainbowprinting@gmail.com
+)
+

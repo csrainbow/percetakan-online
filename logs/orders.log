@@ -1,0 +1,108 @@
+[2026-07-20 20:29:17] Order request received - Array
+(
+    [name] => Hafizah
+    [phone] => 082252569185
+    [address] => Jl. Merdeka Timur Blok 12
+    [notes] => 
+    [payment_method] => transfer
+    [items] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 10
+                    [qty] => 1
+                    [width] => 100
+                    [height] => 0
+                    [customSize] => 1
+                    [material] => 
+                    [matPrice] => 135000
+                    [designService] => upload
+                    [designFile] => 
+                    [designOriginalName] => 
+                )
+
+        )
+
+)
+
+[2026-07-20 20:29:17] Generated order code - Array
+(
+    [order_code] => INV/20260720/D60937
+)
+
+[2026-07-20 20:29:17] Order inserted - Array
+(
+    [order_id] => 11
+)
+
+[2026-07-20 20:29:17] Cart cleared for customer - Array
+(
+    [customer_id] => 2
+)
+
+[2026-07-20 20:29:17] Order committed successfully - Array
+(
+    [order_code] => INV/20260720/D60937
+    [total] => 135000
+    [customer_id] => 2
+)
+
+[2026-07-20 20:29:17] Admin notification sent - Array
+(
+    [email] => csrainbowprinting@gmail.com
+)
+
+[2026-07-20 21:01:24] Order request received - Array
+(
+    [name] => Hafizah
+    [phone] => 082252569185
+    [address] => Jl. Merdeka Timur Blok 12
+    [notes] => 
+    [payment_method] => transfer
+    [items] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 10
+                    [qty] => 1
+                    [width] => 500
+                    [height] => 100
+                    [customSize] => 1
+                    [material] => 
+                    [matPrice] => 135000
+                    [designService] => jasa
+                    [designFile] => 
+                    [designOriginalName] => 
+                )
+
+        )
+
+)
+
+[2026-07-20 21:01:24] Generated order code - Array
+(
+    [order_code] => INV/20260720/419E51
+)
+
+[2026-07-20 21:01:24] Order inserted - Array
+(
+    [order_id] => 12
+)
+
+[2026-07-20 21:01:24] Cart cleared for customer - Array
+(
+    [customer_id] => 2
+)
+
+[2026-07-20 21:01:24] Order committed successfully - Array
+(
+    [order_code] => INV/20260720/419E51
+    [total] => 700000
+    [customer_id] => 2
+)
+
+[2026-07-20 21:01:32] Admin notification sent - Array
+(
+    [email] => csrainbowprinting@gmail.com
+)
+

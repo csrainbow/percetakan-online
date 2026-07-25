@@ -1,0 +1,122 @@
+[20-Jul-2026 00:30:39 Asia/Makassar] PHP Fatal error:  Cannot redeclare seedProducts() (previously declared in /root/percetakan-online/config.php:439) in /root/percetakan-online/includes/functions.php on line 234
+[20-Jul-2026 00:30:42 Asia/Makassar] PHP Fatal error:  Cannot redeclare seedProducts() (previously declared in /root/percetakan-online/config.php:439) in /root/percetakan-online/includes/functions.php on line 234
+[20-Jul-2026 00:30:42 Asia/Makassar] PHP Fatal error:  Cannot redeclare seedProducts() (previously declared in /root/percetakan-online/config.php:439) in /root/percetakan-online/includes/functions.php on line 234
+[20-Jul-2026 00:31:12 Asia/Makassar] PHP Fatal error:  Cannot redeclare seedProducts() (previously declared in /root/percetakan-online/config.php:439) in /root/percetakan-online/includes/functions.php on line 234
+[20-Jul-2026 00:31:12 Asia/Makassar] PHP Fatal error:  Cannot redeclare seedProducts() (previously declared in /root/percetakan-online/config.php:439) in /root/percetakan-online/includes/functions.php on line 234
+[20-Jul-2026 00:31:45 Asia/Makassar] PHP Fatal error:  Cannot redeclare seedProducts() (previously declared in /root/percetakan-online/config.php:439) in /root/percetakan-online/includes/functions.php on line 234
+[20-Jul-2026 00:31:45 Asia/Makassar] PHP Fatal error:  Cannot redeclare seedProducts() (previously declared in /root/percetakan-online/config.php:439) in /root/percetakan-online/includes/functions.php on line 234
+[20-Jul-2026 00:32:15 Asia/Makassar] PHP Fatal error:  Cannot redeclare seedProducts() (previously declared in /root/percetakan-online/config.php:439) in /root/percetakan-online/includes/functions.php on line 234
+[20-Jul-2026 00:32:15 Asia/Makassar] PHP Fatal error:  Cannot redeclare seedProducts() (previously declared in /root/percetakan-online/config.php:439) in /root/percetakan-online/includes/functions.php on line 234
+[20-Jul-2026 00:32:46 Asia/Makassar] PHP Fatal error:  Cannot redeclare seedProducts() (previously declared in /root/percetakan-online/config.php:439) in /root/percetakan-online/includes/functions.php on line 234
+[20-Jul-2026 00:32:46 Asia/Makassar] PHP Fatal error:  Cannot redeclare seedProducts() (previously declared in /root/percetakan-online/config.php:439) in /root/percetakan-online/includes/functions.php on line 234
+[20-Jul-2026 00:33:16 Asia/Makassar] PHP Fatal error:  Cannot redeclare seedProducts() (previously declared in /root/percetakan-online/config.php:439) in /root/percetakan-online/includes/functions.php on line 234
+[20-Jul-2026 00:33:16 Asia/Makassar] PHP Fatal error:  Cannot redeclare seedProducts() (previously declared in /root/percetakan-online/config.php:439) in /root/percetakan-online/includes/functions.php on line 234
+[20-Jul-2026 00:33:49 Asia/Makassar] PHP Fatal error:  Cannot redeclare seedProducts() (previously declared in /root/percetakan-online/config.php:439) in /root/percetakan-online/includes/functions.php on line 234
+[20-Jul-2026 00:33:50 Asia/Makassar] PHP Fatal error:  Cannot redeclare seedProducts() (previously declared in /root/percetakan-online/config.php:439) in /root/percetakan-online/includes/functions.php on line 234
+[20-Jul-2026 00:34:22 Asia/Makassar] PHP Fatal error:  Cannot redeclare seedProducts() (previously declared in /root/percetakan-online/config.php:439) in /root/percetakan-online/includes/functions.php on line 234
+[20-Jul-2026 00:34:23 Asia/Makassar] PHP Fatal error:  Cannot redeclare seedProducts() (previously declared in /root/percetakan-online/config.php:439) in /root/percetakan-online/includes/functions.php on line 234
+[20-Jul-2026 00:34:56 Asia/Makassar] PHP Fatal error:  Cannot redeclare seedProducts() (previously declared in /root/percetakan-online/config.php:439) in /root/percetakan-online/includes/functions.php on line 234
+[20-Jul-2026 00:34:56 Asia/Makassar] PHP Fatal error:  Cannot redeclare seedProducts() (previously declared in /root/percetakan-online/config.php:439) in /root/percetakan-online/includes/functions.php on line 234
+[20-Jul-2026 00:42:39 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 00:43:44 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 00:43:52 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 00:51:44 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 00:51:46 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 00:51:51 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 00:51:56 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 00:52:04 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 00:52:11 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 00:55:48 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 00:55:56 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 00:55:59 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 00:56:32 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 00:56:37 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 00:56:47 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 00:56:49 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 00:56:53 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 01:14:01 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 01:14:04 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 01:14:16 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 01:14:30 Asia/Makassar] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1 no such table: design_uploads in /root/percetakan-online/upload-design.php:101
+Stack trace:
+#0 /root/percetakan-online/upload-design.php(101): PDO->prepare()
+#1 {main}
+  thrown in /root/percetakan-online/upload-design.php on line 101
+[20-Jul-2026 01:14:35 Asia/Makassar] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1 no such table: design_uploads in /root/percetakan-online/upload-design.php:101
+Stack trace:
+#0 /root/percetakan-online/upload-design.php(101): PDO->prepare()
+#1 {main}
+  thrown in /root/percetakan-online/upload-design.php on line 101
+[20-Jul-2026 01:19:38 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 01:19:44 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 01:19:55 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 02:04:02 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 02:05:01 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 03:12:09 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 03:16:25 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 04:14:55 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 04:19:30 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 04:19:41 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 05:09:38 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 05:10:28 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 05:17:41 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 06:34:23 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 07:13:23 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 07:40:30 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 08:00:01 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 08:00:59 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 08:28:03 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 08:33:45 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 08:42:08 Asia/Makassar] PHP Warning:  Undefined variable $socialLinksExist in /root/percetakan-online/includes/footer.php on line 88
+[20-Jul-2026 09:26:44 Asia/Makassar] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1 no such table: design_uploads in /root/percetakan-online/upload-design.php:101
+Stack trace:
+#0 /root/percetakan-online/upload-design.php(101): PDO->prepare()
+#1 {main}
+  thrown in /root/percetakan-online/upload-design.php on line 101
+[20-Jul-2026 11:09:00 Asia/Makassar] Admin login successful: admin from IP: 127.0.0.1
+[20-Jul-2026 14:49:32 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 423
+[20-Jul-2026 14:49:32 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 458
+[20-Jul-2026 14:49:32 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 470
+[20-Jul-2026 14:49:32 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 537
+[20-Jul-2026 14:49:48 Asia/Makassar] Admin login successful: admin from IP: 127.0.0.1
+[20-Jul-2026 19:46:39 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 423
+[20-Jul-2026 19:46:39 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 458
+[20-Jul-2026 19:46:39 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 470
+[20-Jul-2026 19:46:39 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 537
+[20-Jul-2026 20:35:42 Asia/Makassar] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1 no such function: NOW in /root/percetakan-online/payment/confirm.php:151
+Stack trace:
+#0 /root/percetakan-online/payment/confirm.php(151): PDO->prepare()
+#1 {main}
+  thrown in /root/percetakan-online/payment/confirm.php on line 151
+[20-Jul-2026 20:37:39 Asia/Makassar] Admin login successful: admin from IP: 127.0.0.1
+[21-Jul-2026 00:26:05 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 423
+[21-Jul-2026 00:26:05 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 458
+[21-Jul-2026 00:26:05 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 470
+[21-Jul-2026 00:26:05 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 537
+[21-Jul-2026 19:07:55 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 423
+[21-Jul-2026 19:07:55 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 458
+[21-Jul-2026 19:07:55 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 470
+[21-Jul-2026 19:07:55 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 537
+[22-Jul-2026 20:46:22 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 423
+[22-Jul-2026 20:46:22 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 458
+[22-Jul-2026 20:46:22 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 470
+[22-Jul-2026 20:46:22 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 537
+[22-Jul-2026 20:46:27 Asia/Makassar] Admin login successful: admin from IP: 127.0.0.1
+[23-Jul-2026 11:59:19 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 423
+[23-Jul-2026 11:59:19 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 458
+[23-Jul-2026 11:59:19 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 470
+[23-Jul-2026 11:59:19 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 537
+[23-Jul-2026 11:59:23 Asia/Makassar] Admin login successful: admin from IP: 127.0.0.1
+[24-Jul-2026 15:54:27 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 423
+[24-Jul-2026 15:54:27 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 458
+[24-Jul-2026 15:54:27 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 470
+[24-Jul-2026 15:54:27 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 537
+[24-Jul-2026 15:54:30 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 423
+[24-Jul-2026 15:54:30 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 458
+[24-Jul-2026 15:54:30 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 470
+[24-Jul-2026 15:54:30 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 537
+[25-Jul-2026 13:33:23 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 423
+[25-Jul-2026 13:33:23 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 458
+[25-Jul-2026 13:33:23 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 470
+[25-Jul-2026 13:33:23 Asia/Makassar] PHP Warning:  Undefined variable $error in /root/percetakan-online/admin/index.php on line 537
+[25-Jul-2026 13:33:31 Asia/Makassar] Admin login successful: admin from IP: 127.0.0.1
