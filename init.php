@@ -29,7 +29,7 @@ if (!$isAuthorized) {
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Setup Database - Rainbow Printing</title>
+        <title>Setup Database - Percetakan Ikky Share</title>
         <style>
             * { margin: 0; padding: 0; box-sizing: border-box; }
             body { 
@@ -53,10 +53,10 @@ if (!$isAuthorized) {
             .login-box .logo {
                 font-size: 28px;
                 font-weight: 700;
-                color: #2c3e50;
+                color: #111111;
                 margin-bottom: 5px;
             }
-            .login-box .logo span { color: #f39c12; }
+            .login-box .logo span { color: #e53935; }
             .login-box .subtitle {
                 color: #6c757d;
                 font-size: 14px;
@@ -72,13 +72,13 @@ if (!$isAuthorized) {
                 margin-bottom: 12px;
             }
             .login-box input:focus {
-                border-color: #f39c12;
+                border-color: #e53935;
                 outline: none;
             }
             .login-box button {
                 width: 100%;
                 padding: 12px;
-                background: #2c3e50;
+                background: #111111;
                 color: #fff;
                 border: none;
                 border-radius: 8px;
@@ -87,9 +87,9 @@ if (!$isAuthorized) {
                 cursor: pointer;
                 transition: background 0.3s;
             }
-            .login-box button:hover { background: #1a252f; }
+            .login-box button:hover { background: #000000; }
             .login-box .error {
-                color: #e74c3c;
+                color: #d32f2f;
                 font-size: 13px;
                 margin-top: 10px;
             }
@@ -229,7 +229,7 @@ logSetup("Setup completed - Success: " . ($success ? 'Yes' : 'No') . " - Duratio
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Setup Database - Rainbow Printing</title>
+    <title>Setup Database - Percetakan Ikky Share</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { 
@@ -255,9 +255,9 @@ logSetup("Setup completed - Success: " . ($success ? 'Yes' : 'No') . " - Duratio
         }
         .logo h1 {
             font-size: 24px;
-            color: #2c3e50;
+            color: #111111;
         }
-        .logo h1 span { color: #f39c12; }
+        .logo h1 span { color: #e53935; }
         .logo p {
             color: #6c757d;
             font-size: 14px;
@@ -303,11 +303,11 @@ logSetup("Setup completed - Success: " . ($success ? 'Yes' : 'No') . " - Duratio
         .info-item .value {
             font-size: 18px;
             font-weight: 700;
-            color: #2c3e50;
+            color: #111111;
         }
         .info-item .value.success { color: #27ae60; }
-        .info-item .value.error { color: #e74c3c; }
-        .info-item .value.warning { color: #f39c12; }
+        .info-item .value.error { color: #d32f2f; }
+        .info-item .value.warning { color: #e53935; }
         .messages {
             margin: 15px 0;
             padding: 0;
@@ -322,7 +322,7 @@ logSetup("Setup completed - Success: " . ($success ? 'Yes' : 'No') . " - Duratio
         .messages li:last-child { border-bottom: none; }
         .warning-box {
             background: #fef9e7;
-            border: 1px solid #f39c12;
+            border: 1px solid #e53935;
             padding: 12px 16px;
             border-radius: 6px;
             color: #856404;
@@ -349,29 +349,29 @@ logSetup("Setup completed - Success: " . ($success ? 'Yes' : 'No') . " - Duratio
             cursor: pointer;
         }
         .btn-primary {
-            background: #2c3e50;
+            background: #111111;
             color: #fff;
         }
-        .btn-primary:hover { background: #1a252f; }
+        .btn-primary:hover { background: #000000; }
         .btn-success {
             background: #27ae60;
             color: #fff;
         }
         .btn-success:hover { background: #1e8449; }
         .btn-warning {
-            background: #f39c12;
+            background: #e53935;
             color: #fff;
         }
-        .btn-warning:hover { background: #d68910; }
+        .btn-warning:hover { background: #c62828; }
         .btn-danger {
-            background: #e74c3c;
+            background: #d32f2f;
             color: #fff;
         }
-        .btn-danger:hover { background: #c0392b; }
+        .btn-danger:hover { background: #b71c1c; }
         .btn-outline {
             background: transparent;
-            color: #2c3e50;
-            border: 1px solid #2c3e50;
+            color: #111111;
+            border: 1px solid #111111;
         }
         .btn-outline:hover { background: #f8f9fa; }
         @media (max-width: 480px) {
@@ -435,7 +435,7 @@ logSetup("Setup completed - Success: " . ($success ? 'Yes' : 'No') . " - Duratio
                 <li><?= $msg ?></li>
             <?php endforeach; ?>
             <?php foreach ($errors as $err): ?>
-                <li style="color:#e74c3c;"><?= $err ?></li>
+                <li style="color:#d32f2f;"><?= $err ?></li>
             <?php endforeach; ?>
         </ul>
 

@@ -1,6 +1,6 @@
-# Percetakan Rainbow — Online Store
+# Percetakan Ikky Share — Online Store
 
-Toko online untuk Percetakan Rainbow dengan fitur pemesanan, pembayaran DP/Lunas, upload desain, invoice otomatis, dan manajemen admin.
+Toko online untuk Percetakan Ikky Share dengan fitur pemesanan, pembayaran DP/Lunas, upload desain, invoice otomatis, dan manajemen admin.
 
 ## Fitur
 
@@ -51,7 +51,7 @@ php -S 0.0.0.0:8000 -t .
 # Opsional: pasang systemd service
 cat > /etc/systemd/system/percetakan-online.service <<EOF
 [Unit]
-Description=Percetakan Rainbow Online Store
+Description=Percetakan Ikky Share Online Store
 After=network.target
 
 [Service]

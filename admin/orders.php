@@ -287,7 +287,7 @@ include '../includes/header.php';
                 <span class="label">📦 Total</span>
             </div>
             <div class="stat-item">
-                <span class="number" style="color:#f39c12;"><?= $stats['pending'] ?? 0 ?></span>
+                <span class="number" style="color:#e53935;"><?= $stats['pending'] ?? 0 ?></span>
                 <span class="label">⏳ Pending</span>
             </div>
             <div class="stat-item">
@@ -295,7 +295,7 @@ include '../includes/header.php';
                 <span class="label">✅ Lunas</span>
             </div>
             <div class="stat-item">
-                <span class="number" style="color:#f39c12;"><?= $stats['dp'] ?? 0 ?></span>
+                <span class="number" style="color:#e53935;"><?= $stats['dp'] ?? 0 ?></span>
                 <span class="label">💰 DP</span>
             </div>
             <div class="stat-item">
@@ -371,7 +371,7 @@ include '../includes/header.php';
                         <td><?= formatRupiah($o['total']) ?></td>
                         <td><?= formatRupiah($o['total_paid']) ?></td>
                         <td>
-                            <strong style="color: <?= $sisa > 0 ? '#e74c3c' : '#27ae60' ?>">
+                            <strong style="color: <?= $sisa > 0 ? '#d32f2f' : '#27ae60' ?>">
                                 <?= formatRupiah($sisa) ?>
                             </strong>
                             <?php if ($sisa > 0): ?>

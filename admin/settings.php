@@ -83,7 +83,7 @@ include '../includes/header.php';
 }
 .admin-sidebar {
     width: 220px;
-    background: #2c3e50;
+    background: #111111;
     padding: 20px 15px;
     border-radius: 8px;
     flex-shrink: 0;
@@ -92,7 +92,7 @@ include '../includes/header.php';
     height: fit-content;
 }
 .admin-sidebar h2 {
-    color: #f39c12;
+    color: #e53935;
     font-size: 16px;
     margin-bottom: 15px;
     padding-bottom: 10px;
@@ -113,10 +113,10 @@ include '../includes/header.php';
     transition: all 0.3s;
 }
 .admin-sidebar ul li a:hover { background: rgba(255,255,255,0.1); color: #fff; }
-.admin-sidebar ul li a.active { background: #f39c12; color: #fff; }
+.admin-sidebar ul li a.active { background: #e53935; color: #fff; }
 
 .admin-main { flex: 1; min-width: 0; }
-.admin-main h1 { font-size: 24px; color: #2c3e50; margin-bottom: 20px; }
+.admin-main h1 { font-size: 24px; color: #111111; margin-bottom: 20px; }
 
 .alert {
     padding: 12px 15px;
@@ -136,8 +136,8 @@ include '../includes/header.php';
     border: none;
     transition: all 0.3s;
 }
-.btn-primary { background: #2c3e50; color: #fff; }
-.btn-primary:hover { background: #1a252f; }
+.btn-primary { background: #111111; color: #fff; }
+.btn-primary:hover { background: #000000; }
 .btn-success { background: #27ae60; color: #fff; }
 .btn-success:hover { background: #1e8449; }
 
@@ -158,7 +158,7 @@ include '../includes/header.php';
 
 .settings-section h2 {
     font-size: 18px;
-    color: #2c3e50;
+    color: #111111;
     margin-bottom: 15px;
     display: flex;
     align-items: center;
@@ -166,7 +166,7 @@ include '../includes/header.php';
 }
 .settings-section h2 .badge {
     font-size: 11px;
-    background: #f39c12;
+    background: #e53935;
     color: #fff;
     padding: 2px 10px;
     border-radius: 20px;
@@ -180,7 +180,7 @@ include '../includes/header.php';
     font-weight: 600;
     margin-bottom: 5px;
     font-size: 14px;
-    color: #2c3e50;
+    color: #111111;
 }
 .form-group .helper-text {
     font-size: 12px;
@@ -196,7 +196,7 @@ include '../includes/header.php';
     transition: border-color 0.3s;
 }
 .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
-    border-color: #f39c12;
+    border-color: #e53935;
     outline: none;
 }
 .form-row {
@@ -225,7 +225,7 @@ include '../includes/header.php';
     font-size: 13px;
     color: #6c757d;
 }
-.qris-preview .qris-info strong { color: #2c3e50; }
+.qris-preview .qris-info strong { color: #111111; }
 
 /* 🔥 RESPONSIVE */
 @media (max-width: 768px) {
@@ -257,9 +257,9 @@ include '../includes/header.php';
     transition: all 0.3s;
     color: #6c757d;
 }
-.tab-nav .tab-btn:hover { background: #f8f9fa; color: #2c3e50; }
+.tab-nav .tab-btn:hover { background: #f8f9fa; color: #111111; }
 .tab-nav .tab-btn.active {
-    background: #2c3e50;
+    background: #111111;
     color: #fff;
 }
 .tab-section {
@@ -310,7 +310,7 @@ include '../includes/header.php';
                     
                     <div class="form-group">
                         <label>Nama Toko</label>
-                        <input type="text" name="store_name" value="<?= htmlspecialchars($settings['store_name'] ?? 'Rainbow Printing') ?>" placeholder="Nama toko Anda">
+                        <input type="text" name="store_name" value="<?= htmlspecialchars($settings['store_name'] ?? 'Percetakan Ikky Share') ?>" placeholder="Nama toko Anda">
                     </div>
                     <div class="form-group">
                         <label>Alamat</label>
@@ -476,7 +476,7 @@ include '../includes/header.php';
                     
                     <div class="form-group">
                         <label>Teks Footer Invoice</label>
-                        <textarea name="invoice_footer" rows="2"><?= htmlspecialchars($settings['invoice_footer'] ?? 'Terima kasih telah berbelanja di Percetakan Rainbow') ?></textarea>
+                        <textarea name="invoice_footer" rows="2"><?= htmlspecialchars($settings['invoice_footer'] ?? 'Terima kasih telah berbelanja di Percetakan Ikky Share') ?></textarea>
                         <div class="helper-text">Teks yang muncul di bagian bawah invoice</div>
                     </div>
                 </div>
@@ -487,7 +487,7 @@ include '../includes/header.php';
                 <button type="submit" class="btn btn-primary" onclick="return confirmSave()">
                     <i class="fas fa-save"></i> Simpan Pengaturan
                 </button>
-                <button type="reset" class="btn btn-outline" style="background:#fff;color:#2c3e50;border:1px solid #2c3e50;padding:8px 16px;border-radius:6px;cursor:pointer;">
+                <button type="reset" class="btn btn-outline" style="background:#fff;color:#111111;border:1px solid #111111;padding:8px 16px;border-radius:6px;cursor:pointer;">
                     <i class="fas fa-undo"></i> Reset
                 </button>
             </div>

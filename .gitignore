@@ -6,3 +6,4 @@ uploads/designs/
 Thumbs.db
 *.log
 .env
+*.bak*

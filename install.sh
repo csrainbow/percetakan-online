@@ -4,7 +4,7 @@ set -e
 RED='\033[0;31m'; GREEN='\033[0;32m'; YELLOW='\033[1;33m'; CYAN='\033[0;36m'; NC='\033[0m'
 
 echo -e "${CYAN}================================================${NC}"
-echo -e "${CYAN}  Percetakan Rainbow - One Click Install${NC}"
+echo -e "${CYAN}  Percetakan Ikky Share - One Click Install${NC}"
 echo -e "${CYAN}================================================${NC}"
 
 # --- Config ---
@@ -56,7 +56,7 @@ if [ ! -f "$SERVICE_FILE" ]; then
     echo -e "${YELLOW}⚙️  Creating systemd service...${NC}"
     cat > "$SERVICE_FILE" <<EOF
 [Unit]
-Description=Percetakan Rainbow Online Store
+Description=Percetakan Ikky Share Online Store
 After=network.target
 
 [Service]

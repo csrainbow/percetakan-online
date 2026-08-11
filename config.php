@@ -34,7 +34,7 @@ $baseUrl = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? 'https' : '
 define('BASE_URL', $baseUrl);
 
 // 🔥 Nama Toko
-define('SITE_NAME', 'Rainbow Printing');
+define('SITE_NAME', 'Percetakan Ikky Share');
 define('SITE_DESCRIPTION', 'Percetakan online terpercaya di Samarinda. Cetak undangan, stiker, banner, dan kebutuhan percetakan lainnya.');
 
 // 🔥 WhatsApp
@@ -42,7 +42,7 @@ define('WHATSAPP_NUMBER', '6281234567890');
 
 // 🔥 Admin Login
 define('ADMIN_USERNAME', 'admin');
-define('ADMIN_PASSWORD_HASH', '$2y$10$0P6ctbBhBr7BmiHhifZvy.5vU694Ri4RHSdEbK14Cjc6ejzWOyBdS');
+define('ADMIN_PASSWORD_HASH', '$2y$10$Ytza3sIXDe9rzF/EENxO0O96g9sxfDVW8JD/GH3U7eV3x1R0PCeTm');
 
 // ============================================
 // LOGS FOLDER

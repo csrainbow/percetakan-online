@@ -214,7 +214,7 @@ if (in_array($transactionStatus, ['capture', 'settlement'])) {
                     $message .= "Sisa pembayaran: Rp " . number_format($order['total'] - $newTotalPaid, 0, ',', '.') . "\n";
                     $message .= "Silakan lunasi sisa pembayaran melalui halaman pesanan Anda.\n\n";
                 }
-                $message .= "Terima kasih telah berbelanja di Rainbow Printing!\n";
+                $message .= "Terima kasih telah berbelanja di Percetakan Ikky Share!\n";
                 $message .= "Link: https://rainbowprinting.web.id/customer/order-detail.php?order=" . $order['order_code'];
                 sendEmail($customerEmail, $subject, $message);
                 logMidtrans("📧 Customer email sent to: $customerEmail");
